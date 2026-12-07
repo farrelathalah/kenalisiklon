@@ -1,7 +1,19 @@
 # Kenali Siklon, Waspadai Banjir
 
-Infografis digital interaktif berbasis web tentang siklon tropis, hujan lebat, dan risiko banjir di Indonesia. Dibaca dengan menggulir sebagai satu perjalanan zoom: Bumi, badai dari satelit, mata badai, kota diguyur hujan, di dalam rumah, dan peta jejak siklon di layar TV.
+Website edukasi interaktif tentang siklon tropis dan kaitannya dengan banjir,
+untuk masyarakat umum tanpa latar belakang meteorologi.
 
-Disusun oleh PT AeroResilience Indonesia (Kelompok 4) untuk Kelompok 3, WI2022 Manajemen Proyek, Program Studi Meteorologi ITB, Semester I 2026/2027.
+Website: https://kenalisiklon.vercel.app
 
-Seluruh web ada di satu file, `index.html` (HTML, CSS, dan JavaScript, dengan gambar tertanam). Tidak perlu proses build. Produk ini bersifat edukatif dan bukan pengganti informasi resmi BMKG, BNPB, atau BPBD.
+## Isi
+- Pengertian dan proses pembentukan siklon tropis
+- Bahaya siklon dan kaitannya dengan banjir di wilayah jauh
+- Peta lintasan Vamei (2001), Cempaka (2017), Seroja (2021), dan Senyar (2025)
+- Langkah siaga sebelum, saat, dan sesudah kejadian
+
+## Data
+Lintasan siklon dari NOAA IBTrACS v04r01.
+
+## Tim
+Kelompok 4 (PT AeroResilience Indonesia), WI2022 Manajemen Proyek,
+Program Studi Meteorologi ITB, 2026.
